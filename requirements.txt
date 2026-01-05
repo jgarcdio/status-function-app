@@ -1,0 +1,5 @@
+azure-storage-blob==12.22.0
+pydantic==2.9.2
+azure-data-tables==12.7.0
+python-dotenv==1.0.1
+azure-functions==1.18.0
