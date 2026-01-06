@@ -4,7 +4,7 @@ from logger.logging import configure_logging
 
 logger = configure_logging()
 
-app = func.FunctionApp(http_auth_level=func.AuthLevel.FUNCTION)
+app = func.FunctionApp(http_auth_level=func.AuthLevel.ANONYMOUS)
 
 @app.route(route="v1/documentation-status", methods=["POST"])
 def create_or_update_status(req: func.HttpRequest) -> func.HttpResponse:
